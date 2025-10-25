@@ -1,0 +1,97 @@
+:root {
+  --bg: #0e1418;
+  --card: #1a2229;
+  --accent: #f4b942;
+  --text: #f1f1f1;
+  --extra: #ff5555;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+h1 {
+  color: var(--accent);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: var(--accent);
+  color: #000;
+  transition: 0.3s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.extra-input {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+input[type="number"] {
+  width: 60%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background: #222;
+  color: #fff;
+  text-align: center;
+  font-size: 16px;
+}
+
+.log {
+  margin-top: 25px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.entry {
+  background: #1e2a31;
+  border-left: 5px solid var(--accent);
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+.entry.extra {
+  border-left: 5px solid var(--extra);
+  background: rgba(255, 85, 85, 0.15);
+}
+
+.entry span {
+  display: block;
+  color: #ccc;
+  font-size: 13px;
+}
+
